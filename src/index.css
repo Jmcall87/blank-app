@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-deep-dusk: #0E1123;
+    --color-indigo-veil: #1B2044;
+    --color-dawn-amber: #F2A65A;
+    --color-ember-coral: #E8785A;
+    --color-sea-glass: #6FD8C7;
+    --color-mist: #E7E9F5;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Public Sans', system-ui, sans-serif;
+    background-color: var(--color-deep-dusk);
+    color: var(--color-mist);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-sea-glass);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-veil/60 backdrop-blur-xl rounded-card border border-white/5;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 rounded-2px bg-amber text-dusk font-body font-medium text-base tracking-wide transition-all duration-200 hover:bg-amber/90 hover:shadow-glow-amber;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-4 rounded-2px border border-mist/30 text-mist font-body font-medium text-base tracking-wide transition-all duration-200 hover:border-mist/60 hover:bg-white/5;
+  }
+
+  .section-heading {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl tracking-tight leading-tight;
+  }
+
+  .section-subheading {
+    @apply font-body text-lg md:text-xl text-mist/70 max-w-2xl leading-relaxed;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
