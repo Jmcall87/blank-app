@@ -1,0 +1,17 @@
+{
+  "name": "Presence — Meditation Together",
+  "short_name": "Presence",
+  "description": "At any moment, someone somewhere in the world is meditating.",
+  "start_url": "/home",
+  "display": "standalone",
+  "background_color": "#0E1123",
+  "theme_color": "#0E1123",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
